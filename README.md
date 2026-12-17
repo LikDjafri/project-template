@@ -18,5 +18,5 @@
 [Les commandes d'installation et de lancement.]
 
 ## Démarche
-Ce projet a été construit en approche Product Builder, de la discovery à la mise en production, avec l'appui d'agents IA.
+J'ai construit ce projet de bout en bout, du cadrage à la mise en production, avec l'appui d'agents IA.
 Le cadrage est dans [`docs/brief.md`](docs/brief.md), les décisions dans [`docs/decisions.md`](docs/decisions.md) et le journal de bord dans [`docs/journal.md`](docs/journal.md).
