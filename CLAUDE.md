@@ -21,4 +21,5 @@ Le cadrage complet est dans `docs/brief.md`. Lis-le avant toute décision foncti
 
 ## Règles propres à ce projet
 - Toute décision technique ou produit importante est consignée dans `docs/decisions.md` (date, décision, raison, alternatives écartées).
+- À la fin d'une session de travail, propose une entrée pour `docs/journal.md` en suivant son modèle. Attends ma validation avant de l'enregistrer.
 - [Ajouter ici les conventions spécifiques au projet.]
