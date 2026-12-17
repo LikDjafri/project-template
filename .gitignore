@@ -1,0 +1,23 @@
+# Dependencies (re-downloaded with npm install)
+node_modules/
+
+# Secrets and environment variables: NEVER commit these
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+.next/
+coverage/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code personal settings (machine-specific)
+.claude/settings.local.json
