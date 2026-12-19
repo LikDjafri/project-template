@@ -19,4 +19,4 @@
 
 ## Démarche
 J'ai construit ce projet de bout en bout, du cadrage à la mise en production, avec l'appui d'agents IA.
-Le cadrage est dans [`docs/brief.md`](docs/brief.md), les décisions dans [`docs/decisions.md`](docs/decisions.md) et le journal de bord dans [`docs/journal.md`](docs/journal.md).
+Le cadrage est dans [`docs/brief.md`](docs/brief.md), le vocabulaire dans [`GLOSSARY.md`](GLOSSARY.md), les décisions dans [`docs/adr/`](docs/adr/) et le journal de bord dans [`docs/journal.md`](docs/journal.md).
